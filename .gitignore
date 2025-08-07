@@ -1,0 +1,11 @@
+# Ignora o ambiente virtual do Python
+venv/
+
+# Ignora o banco de dados do Django
+db.sqlite3
+
+# Ignora arquivos de cache do Python
+__pycache__/
+
+# Ignora arquivos de configurações locais
+.vscode/

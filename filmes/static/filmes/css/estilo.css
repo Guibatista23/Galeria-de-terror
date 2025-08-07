@@ -1,0 +1,73 @@
+/* filmes/static/filmes/css/estilo.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d0d0d;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #ff3d00;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #ff3d00;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.filme-card {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filme-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.9);
+}
+
+.filme-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.filme-info {
+    padding: 20px;
+}
+
+.filme-info h2 {
+    font-size: 1.5em;
+    color: #ff3d00;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.filme-info p {
+    font-size: 0.9em;
+    color: #a0a0a0;
+    font-style: italic;
+    margin: 0;
+}

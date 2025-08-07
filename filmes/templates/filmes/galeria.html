@@ -1,0 +1,49 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria de Filmes de Terror</title>
+<link rel="stylesheet" href="{% static 'filmes/css/estilo.css' %}">
+</head>
+<body>
+
+<div class="container">
+<header>
+<h1>Galeria de Filmes de Terror</h1>
+</header>
+
+<div class="galeria">
+
+    <div class="filme-card">
+        <img src="{% static 'filmes/imagens/a-bruxa.jpg' %}" alt="Capa do filme A Bruxa">
+        <div class="filme-info">
+            <h2>A Bruxa (2015)</h2>
+            <p>O terror psicológico de uma família puritana.</p>
+        </div>
+    </div>
+
+    <div class="filme-card">
+        <img src="{% static 'filmes/imagens/invocacao-do-mal.jpg' %}" alt="Capa do filme Invocação do Mal">
+        <div class="filme-info">
+            <h2>Invocação do Mal (2013)</h2>
+            <p>Baseado em arquivos de casos paranormais de Ed e Lorraine Warren.</p>
+        </div>
+    </div>
+
+    <div class="filme-card">
+        <img src="{% static 'filmes/imagens/panico.jpg' %}" alt="Capa do filme Pânico">
+        <div class="filme-info">
+            <h2>Pânico (1996)</h2>
+            <p>Um clássico slasher que mistura terror e humor negro.</p>
+        </div>
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
